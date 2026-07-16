@@ -76,7 +76,8 @@ The website follows modern UI principles, is fully responsive, and provides visi
 
 # 📸 Project Preview
 
-<img width="1920" height="5159" alt="image" src="https://github.com/user-attachments/assets/18568b1f-21a7-444e-8c4b-12b79f8057ac" />
+<img width="1920" height="5295" alt="image" src="https://github.com/user-attachments/assets/73faa38b-8015-44bf-89de-1e89179ab7dd" />
+
 
 
 > Replace **preview.png** with your project screenshot.
